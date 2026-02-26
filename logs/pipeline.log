@@ -1,0 +1,513 @@
+2026-02-25 20:23:33,413 - INFO - Logger initialized
+2026-02-25 20:23:33,413 - WARNING - ehr.csv not found in data folder
+2026-02-25 20:23:33,413 - WARNING - vitals.csv not found in data folder
+2026-02-25 20:23:33,413 - WARNING - labs.csv not found in data folder
+2026-02-25 20:23:33,413 - INFO - Bronze layer completed
+2026-02-25 20:26:13,459 - INFO - Logger initialized
+2026-02-25 20:26:13,463 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 20:26:13,464 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 20:26:13,465 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 20:26:13,465 - INFO - Bronze layer completed
+2026-02-25 20:38:19,981 - INFO - Logger initialized
+2026-02-25 20:38:19,981 - INFO - Pipeline Execution Started
+2026-02-25 20:38:19,981 - INFO - Logger initialized
+2026-02-25 20:38:19,985 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 20:38:19,985 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 20:38:19,986 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 20:38:19,986 - INFO - Bronze layer completed
+2026-02-25 20:38:19,986 - INFO - Starting Silver Layer
+2026-02-25 20:38:19,987 - INFO - Cleaning dataframe started
+2026-02-25 20:38:19,990 - INFO - Removed 0 duplicate rows
+2026-02-25 20:38:19,990 - INFO - Cleaning dataframe completed
+2026-02-25 20:38:19,990 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-25 20:38:19,991 - INFO - Cleaning dataframe started
+2026-02-25 20:38:19,991 - INFO - Removed 0 duplicate rows
+2026-02-25 20:38:19,991 - INFO - Cleaning dataframe completed
+2026-02-25 20:38:19,992 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-25 20:38:19,992 - INFO - Cleaning dataframe started
+2026-02-25 20:38:19,992 - INFO - Removed 0 duplicate rows
+2026-02-25 20:38:19,992 - INFO - Cleaning dataframe completed
+2026-02-25 20:38:19,993 - INFO - labs.csv processed and saved to Silver layer
+2026-02-25 20:38:19,993 - INFO - Silver Layer Completed
+2026-02-25 20:38:19,993 - INFO - Pipeline Execution Finished
+2026-02-25 21:19:59,027 - INFO - Logger initialized
+2026-02-25 21:19:59,027 - INFO - Pipeline Execution Started
+2026-02-25 21:19:59,027 - INFO - Logger initialized
+2026-02-25 21:19:59,031 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 21:19:59,032 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 21:19:59,033 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 21:19:59,033 - INFO - Bronze layer completed
+2026-02-25 21:19:59,033 - INFO - Starting Silver Layer
+2026-02-25 21:19:59,033 - INFO - Cleaning dataframe started
+2026-02-25 21:19:59,034 - INFO - Removed 0 duplicate rows
+2026-02-25 21:19:59,035 - INFO - Cleaning dataframe completed
+2026-02-25 21:19:59,035 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-25 21:19:59,036 - INFO - Cleaning dataframe started
+2026-02-25 21:19:59,036 - INFO - Removed 0 duplicate rows
+2026-02-25 21:19:59,036 - INFO - Cleaning dataframe completed
+2026-02-25 21:19:59,036 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-25 21:19:59,037 - INFO - Cleaning dataframe started
+2026-02-25 21:19:59,037 - INFO - Removed 0 duplicate rows
+2026-02-25 21:19:59,037 - INFO - Cleaning dataframe completed
+2026-02-25 21:19:59,038 - INFO - labs.csv processed and saved to Silver layer
+2026-02-25 21:19:59,038 - INFO - Silver Layer Completed
+2026-02-25 21:19:59,038 - INFO - Pipeline Execution Finished
+2026-02-25 21:21:18,055 - INFO - Logger initialized
+2026-02-25 21:21:18,055 - INFO - Pipeline Execution Started
+2026-02-25 21:21:18,055 - INFO - Logger initialized
+2026-02-25 21:21:18,059 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 21:21:18,060 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 21:21:18,061 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 21:21:18,061 - INFO - Bronze layer completed
+2026-02-25 21:21:18,061 - INFO - Starting Silver Layer
+2026-02-25 21:21:18,062 - INFO - Cleaning dataframe started
+2026-02-25 21:21:18,065 - INFO - Removed 0 duplicate rows
+2026-02-25 21:21:18,065 - INFO - Cleaning dataframe completed
+2026-02-25 21:21:18,066 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-25 21:21:18,066 - INFO - Cleaning dataframe started
+2026-02-25 21:21:18,067 - INFO - Removed 0 duplicate rows
+2026-02-25 21:21:18,067 - INFO - Cleaning dataframe completed
+2026-02-25 21:21:18,067 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-25 21:21:18,068 - INFO - Cleaning dataframe started
+2026-02-25 21:21:18,068 - INFO - Removed 0 duplicate rows
+2026-02-25 21:21:18,068 - INFO - Cleaning dataframe completed
+2026-02-25 21:21:18,068 - INFO - labs.csv processed and saved to Silver layer
+2026-02-25 21:21:18,068 - INFO - Silver Layer Completed
+2026-02-25 21:21:18,068 - INFO - Pipeline Execution Finished
+2026-02-25 21:33:52,190 - INFO - Logger initialized
+2026-02-25 21:33:52,190 - INFO - Pipeline Execution Started
+2026-02-25 21:33:52,194 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 21:33:52,195 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 21:33:52,457 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 21:33:52,457 - INFO - Bronze layer completed
+2026-02-25 21:33:52,459 - INFO - Starting Silver Layer
+2026-02-25 21:33:52,460 - INFO - Cleaning dataframe started
+2026-02-25 21:33:52,466 - INFO - Removed 0 duplicate rows
+2026-02-25 21:33:52,466 - INFO - Cleaning dataframe completed
+2026-02-25 21:33:52,466 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-25 21:33:52,467 - INFO - Cleaning dataframe started
+2026-02-25 21:33:52,467 - INFO - Removed 0 duplicate rows
+2026-02-25 21:33:52,467 - INFO - Cleaning dataframe completed
+2026-02-25 21:33:52,468 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-25 21:33:52,547 - INFO - Cleaning dataframe started
+2026-02-25 21:33:52,576 - INFO - Removed 534 duplicate rows
+2026-02-25 21:33:52,604 - INFO - Cleaning dataframe completed
+2026-02-25 21:33:52,779 - INFO - labs.csv processed and saved to Silver layer
+2026-02-25 21:33:52,779 - INFO - Silver Layer Completed
+2026-02-25 21:33:52,781 - INFO - Starting Gold Layer
+2026-02-25 21:33:52,858 - ERROR - Gold layer failed: 'patient_id'
+2026-02-25 21:33:52,858 - INFO - Gold Layer Completed
+2026-02-25 21:33:52,860 - INFO - Pipeline Execution Finished
+2026-02-25 21:47:29,488 - INFO - Logger initialized
+2026-02-25 21:47:29,488 - INFO - Pipeline Execution Started
+2026-02-25 21:47:29,763 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 21:47:29,763 - INFO - Bronze layer completed
+2026-02-25 21:47:29,765 - INFO - Starting Silver Layer
+2026-02-25 21:47:29,850 - INFO - Cleaning dataframe started
+2026-02-25 21:47:29,882 - INFO - Removed 534 duplicate rows
+2026-02-25 21:47:29,909 - INFO - Cleaning dataframe completed
+2026-02-25 21:47:30,082 - INFO - labs.csv processed and saved to Silver layer
+2026-02-25 21:47:30,082 - INFO - Silver Layer Completed
+2026-02-25 21:47:30,084 - INFO - Starting Gold Layer
+2026-02-25 21:47:30,161 - ERROR - Gold layer failed: 'Doctor'
+2026-02-25 21:47:30,161 - INFO - Gold Layer Completed
+2026-02-25 21:47:30,163 - INFO - Pipeline Execution Finished
+2026-02-25 21:51:39,514 - INFO - Logger initialized
+2026-02-25 21:51:39,514 - INFO - Pipeline Execution Started
+2026-02-25 21:51:39,518 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 21:51:39,518 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 21:51:39,519 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 21:51:39,519 - INFO - Bronze layer completed
+2026-02-25 21:51:39,519 - INFO - Pipeline Execution Finished
+2026-02-25 21:52:28,711 - INFO - Logger initialized
+2026-02-25 21:52:28,711 - INFO - Pipeline Execution Started
+2026-02-25 21:52:28,715 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 21:52:28,716 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 21:52:28,716 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 21:52:28,716 - INFO - Bronze layer completed
+2026-02-25 21:52:28,716 - INFO - Starting Silver Layer
+2026-02-25 21:52:28,717 - INFO - Cleaning dataframe started
+2026-02-25 21:52:28,720 - INFO - Removed 0 duplicate rows
+2026-02-25 21:52:28,720 - INFO - Cleaning dataframe completed
+2026-02-25 21:52:28,721 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-25 21:52:28,721 - INFO - Cleaning dataframe started
+2026-02-25 21:52:28,722 - INFO - Removed 0 duplicate rows
+2026-02-25 21:52:28,722 - INFO - Cleaning dataframe completed
+2026-02-25 21:52:28,722 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-25 21:52:28,723 - INFO - Cleaning dataframe started
+2026-02-25 21:52:28,723 - INFO - Removed 0 duplicate rows
+2026-02-25 21:52:28,725 - INFO - Converted timestamp column
+2026-02-25 21:52:28,725 - INFO - Cleaning dataframe completed
+2026-02-25 21:52:28,726 - INFO - labs.csv processed and saved to Silver layer
+2026-02-25 21:52:28,726 - INFO - Silver Layer Completed
+2026-02-25 21:52:28,726 - INFO - Pipeline Execution Finished
+2026-02-25 21:52:48,714 - INFO - Logger initialized
+2026-02-25 21:52:48,714 - INFO - Pipeline Execution Started
+2026-02-25 21:52:48,718 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 21:52:48,719 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 21:52:48,720 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 21:52:48,720 - INFO - Bronze layer completed
+2026-02-25 21:52:48,720 - INFO - Starting Silver Layer
+2026-02-25 21:52:48,720 - INFO - Cleaning dataframe started
+2026-02-25 21:52:48,723 - INFO - Removed 0 duplicate rows
+2026-02-25 21:52:48,723 - INFO - Cleaning dataframe completed
+2026-02-25 21:52:48,724 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-25 21:52:48,724 - INFO - Cleaning dataframe started
+2026-02-25 21:52:48,725 - INFO - Removed 0 duplicate rows
+2026-02-25 21:52:48,725 - INFO - Cleaning dataframe completed
+2026-02-25 21:52:48,725 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-25 21:52:48,725 - INFO - Cleaning dataframe started
+2026-02-25 21:52:48,726 - INFO - Removed 0 duplicate rows
+2026-02-25 21:52:48,729 - INFO - Converted timestamp column
+2026-02-25 21:52:48,729 - INFO - Cleaning dataframe completed
+2026-02-25 21:52:48,729 - INFO - labs.csv processed and saved to Silver layer
+2026-02-25 21:52:48,729 - INFO - Silver Layer Completed
+2026-02-25 21:52:48,729 - INFO - Starting Gold Layer
+2026-02-25 21:52:48,731 - INFO - Total unique patients: 10
+2026-02-25 21:52:48,732 - ERROR - Gold layer failed: 'Column not found: heart_rate'
+2026-02-25 21:52:48,732 - INFO - Gold Layer Completed
+2026-02-25 21:52:48,732 - INFO - Pipeline Execution Finished
+2026-02-25 21:55:43,847 - INFO - Logger initialized
+2026-02-25 21:55:43,847 - INFO - Pipeline Execution Started
+2026-02-25 21:55:43,851 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 21:55:43,852 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 21:55:43,853 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 21:55:43,853 - INFO - Bronze layer completed
+2026-02-25 21:55:43,853 - INFO - Starting Silver Layer
+2026-02-25 21:55:43,853 - INFO - Cleaning dataframe started
+2026-02-25 21:55:43,856 - INFO - Removed 0 duplicate rows
+2026-02-25 21:55:43,856 - INFO - Cleaning dataframe completed
+2026-02-25 21:55:43,856 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-25 21:55:43,857 - INFO - Cleaning dataframe started
+2026-02-25 21:55:43,857 - INFO - Removed 0 duplicate rows
+2026-02-25 21:55:43,857 - INFO - Cleaning dataframe completed
+2026-02-25 21:55:43,858 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-25 21:55:43,858 - INFO - Cleaning dataframe started
+2026-02-25 21:55:43,858 - INFO - Removed 0 duplicate rows
+2026-02-25 21:55:43,861 - INFO - Converted timestamp column
+2026-02-25 21:55:43,861 - INFO - Cleaning dataframe completed
+2026-02-25 21:55:43,861 - INFO - labs.csv processed and saved to Silver layer
+2026-02-25 21:55:43,861 - INFO - Silver Layer Completed
+2026-02-25 21:55:43,861 - INFO - Starting Gold Layer
+2026-02-25 21:55:43,863 - INFO - Total unique patients: 10
+2026-02-25 21:55:43,863 - ERROR - Gold layer failed: 'heart_rate'
+2026-02-25 21:55:43,863 - INFO - Gold Layer Completed
+2026-02-25 21:55:43,863 - INFO - Pipeline Execution Finished
+2026-02-25 21:56:55,160 - INFO - Logger initialized
+2026-02-25 21:56:55,161 - INFO - Pipeline Execution Started
+2026-02-25 21:56:55,165 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 21:56:55,166 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 21:56:55,167 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 21:56:55,167 - INFO - Bronze layer completed
+2026-02-25 21:56:55,167 - INFO - Starting Silver Layer
+2026-02-25 21:56:55,167 - INFO - Cleaning dataframe started
+2026-02-25 21:56:55,171 - INFO - Removed 0 duplicate rows
+2026-02-25 21:56:55,171 - INFO - Cleaning dataframe completed
+2026-02-25 21:56:55,171 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-25 21:56:55,171 - INFO - Cleaning dataframe started
+2026-02-25 21:56:55,172 - INFO - Removed 0 duplicate rows
+2026-02-25 21:56:55,172 - INFO - Cleaning dataframe completed
+2026-02-25 21:56:55,172 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-25 21:56:55,173 - INFO - Cleaning dataframe started
+2026-02-25 21:56:55,173 - INFO - Removed 0 duplicate rows
+2026-02-25 21:56:55,176 - INFO - Converted timestamp column
+2026-02-25 21:56:55,176 - INFO - Cleaning dataframe completed
+2026-02-25 21:56:55,177 - INFO - labs.csv processed and saved to Silver layer
+2026-02-25 21:56:55,177 - INFO - Silver Layer Completed
+2026-02-25 21:56:55,177 - INFO - Starting Gold Layer
+2026-02-25 21:56:55,178 - INFO - Total unique patients: 10
+2026-02-25 21:56:55,178 - INFO - Average Heart Rate: 91.1
+2026-02-25 21:56:55,180 - ERROR - Gold layer failed: 'Column not found: heart_rate'
+2026-02-25 21:56:55,180 - INFO - Gold Layer Completed
+2026-02-25 21:56:55,180 - INFO - Pipeline Execution Finished
+2026-02-25 21:57:50,489 - INFO - Logger initialized
+2026-02-25 21:57:50,489 - INFO - Pipeline Execution Started
+2026-02-25 21:57:50,494 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 21:57:50,494 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 21:57:50,495 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 21:57:50,495 - INFO - Bronze layer completed
+2026-02-25 21:57:50,495 - INFO - Starting Silver Layer
+2026-02-25 21:57:50,496 - INFO - Cleaning dataframe started
+2026-02-25 21:57:50,499 - INFO - Removed 0 duplicate rows
+2026-02-25 21:57:50,499 - INFO - Cleaning dataframe completed
+2026-02-25 21:57:50,499 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-25 21:57:50,500 - INFO - Cleaning dataframe started
+2026-02-25 21:57:50,500 - INFO - Removed 0 duplicate rows
+2026-02-25 21:57:50,500 - INFO - Cleaning dataframe completed
+2026-02-25 21:57:50,500 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-25 21:57:50,501 - INFO - Cleaning dataframe started
+2026-02-25 21:57:50,501 - INFO - Removed 0 duplicate rows
+2026-02-25 21:57:50,504 - INFO - Converted timestamp column
+2026-02-25 21:57:50,504 - INFO - Cleaning dataframe completed
+2026-02-25 21:57:50,505 - INFO - labs.csv processed and saved to Silver layer
+2026-02-25 21:57:50,505 - INFO - Silver Layer Completed
+2026-02-25 21:57:50,505 - INFO - Starting Gold Layer
+2026-02-25 21:57:50,506 - INFO - Total unique patients: 10
+2026-02-25 21:57:50,507 - INFO - Average Heart Rate: 91.1
+2026-02-25 21:57:50,510 - INFO - Gold summaries created successfully
+2026-02-25 21:57:50,510 - INFO - Gold Layer Completed
+2026-02-25 21:57:50,510 - INFO - Pipeline Execution Finished
+2026-02-25 22:10:18,043 - INFO - Logger initialized
+2026-02-25 22:10:18,043 - INFO - Pipeline Execution Started
+2026-02-25 22:10:18,049 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 22:10:18,050 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 22:10:18,051 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 22:10:18,051 - INFO - Bronze layer completed
+2026-02-25 22:10:18,051 - INFO - Starting Silver Layer
+2026-02-25 22:10:18,052 - INFO - Cleaning dataframe started
+2026-02-25 22:10:18,055 - INFO - Removed 0 duplicate rows
+2026-02-25 22:10:18,055 - INFO - Cleaning dataframe completed
+2026-02-25 22:10:18,056 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-25 22:10:18,056 - INFO - Cleaning dataframe started
+2026-02-25 22:10:18,057 - INFO - Removed 0 duplicate rows
+2026-02-25 22:10:18,057 - INFO - Cleaning dataframe completed
+2026-02-25 22:10:18,057 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-25 22:10:18,058 - INFO - Cleaning dataframe started
+2026-02-25 22:10:18,058 - INFO - Removed 0 duplicate rows
+2026-02-25 22:10:18,061 - INFO - Converted timestamp column
+2026-02-25 22:10:18,061 - INFO - Cleaning dataframe completed
+2026-02-25 22:10:18,062 - INFO - labs.csv processed and saved to Silver layer
+2026-02-25 22:10:18,062 - INFO - Silver Layer Completed
+2026-02-25 22:10:18,062 - INFO - Starting Gold Layer
+2026-02-25 22:10:18,064 - INFO - Total unique patients: 10
+2026-02-25 22:10:18,064 - INFO - Average Heart Rate: 91.1
+2026-02-25 22:10:18,068 - INFO - Gold summaries created successfully
+2026-02-25 22:10:18,068 - INFO - Gold Layer Completed
+2026-02-25 22:10:18,068 - INFO - Starting Visualization Layer
+2026-02-25 22:10:19,134 - INFO - Visualizations created successfully
+2026-02-25 22:10:19,134 - INFO - Visualization Layer Completed
+2026-02-25 22:10:19,134 - INFO - Pipeline Execution Finished
+2026-02-25 22:16:22,407 - INFO - Logger initialized
+2026-02-25 22:16:22,407 - INFO - Pipeline Execution Started
+2026-02-25 22:16:22,412 - INFO - Bronze layer: Copied ehr.csv
+2026-02-25 22:16:22,413 - INFO - Bronze layer: Copied vitals.csv
+2026-02-25 22:16:22,414 - INFO - Bronze layer: Copied labs.csv
+2026-02-25 22:16:22,414 - INFO - Bronze layer completed
+2026-02-25 22:16:22,414 - INFO - Starting Silver Layer
+2026-02-25 22:16:22,414 - INFO - Cleaning dataframe started
+2026-02-25 22:16:22,418 - INFO - Removed 0 duplicate rows
+2026-02-25 22:16:22,418 - INFO - Cleaning dataframe completed
+2026-02-25 22:16:22,418 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-25 22:16:22,419 - INFO - Cleaning dataframe started
+2026-02-25 22:16:22,419 - INFO - Removed 0 duplicate rows
+2026-02-25 22:16:22,420 - INFO - Cleaning dataframe completed
+2026-02-25 22:16:22,420 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-25 22:16:22,421 - INFO - Cleaning dataframe started
+2026-02-25 22:16:22,421 - INFO - Removed 0 duplicate rows
+2026-02-25 22:16:22,424 - INFO - Converted timestamp column
+2026-02-25 22:16:22,424 - INFO - Cleaning dataframe completed
+2026-02-25 22:16:22,426 - INFO - labs.csv processed and saved to Silver layer
+2026-02-25 22:16:22,426 - INFO - Silver Layer Completed
+2026-02-25 22:16:22,426 - INFO - Starting Gold Layer
+2026-02-25 22:16:22,427 - INFO - Total unique patients: 10
+2026-02-25 22:16:22,427 - INFO - Average Heart Rate: 91.1
+2026-02-25 22:16:22,429 - INFO - Heart rate anomalies detected: 1
+2026-02-25 22:16:22,430 - INFO - High BP cases detected: 3
+2026-02-25 22:16:22,433 - INFO - Gold summaries created successfully
+2026-02-25 22:16:22,433 - INFO - Gold Layer Completed
+2026-02-25 22:16:22,433 - INFO - Starting Visualization Layer
+2026-02-25 22:16:22,754 - INFO - Visualizations created successfully
+2026-02-25 22:16:22,754 - INFO - Visualization Layer Completed
+2026-02-25 22:16:22,754 - INFO - Pipeline Execution Finished
+2026-02-26 10:53:46,792 - INFO - Logger initialized
+2026-02-26 10:53:46,792 - INFO - Pipeline Execution Started
+2026-02-26 10:53:46,799 - INFO - Bronze layer: Copied ehr.csv
+2026-02-26 10:53:46,800 - INFO - Bronze layer: Copied vitals.csv
+2026-02-26 10:53:46,801 - INFO - Bronze layer: Copied labs.csv
+2026-02-26 10:53:46,801 - INFO - Bronze layer completed
+2026-02-26 10:53:46,801 - INFO - Starting Silver Layer
+2026-02-26 10:53:46,802 - INFO - Cleaning dataframe started
+2026-02-26 10:53:46,805 - INFO - Removed 0 duplicate rows
+2026-02-26 10:53:46,805 - INFO - Cleaning dataframe completed
+2026-02-26 10:53:46,806 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-26 10:53:46,806 - INFO - Cleaning dataframe started
+2026-02-26 10:53:46,807 - INFO - Removed 0 duplicate rows
+2026-02-26 10:53:46,807 - INFO - Cleaning dataframe completed
+2026-02-26 10:53:46,807 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-26 10:53:46,807 - INFO - Cleaning dataframe started
+2026-02-26 10:53:46,808 - INFO - Removed 0 duplicate rows
+2026-02-26 10:53:46,811 - INFO - Converted timestamp column
+2026-02-26 10:53:46,811 - INFO - Cleaning dataframe completed
+2026-02-26 10:53:46,813 - INFO - labs.csv processed and saved to Silver layer
+2026-02-26 10:53:46,813 - INFO - Silver Layer Completed
+2026-02-26 10:53:46,813 - INFO - Initializing database
+2026-02-26 10:53:46,815 - INFO - Database initialized successfully
+2026-02-26 10:53:46,815 - INFO - Starting Gold Layer
+2026-02-26 10:53:46,817 - INFO - Total unique patients: 10
+2026-02-26 10:53:46,817 - INFO - Average Heart Rate: 91.1
+2026-02-26 10:53:46,819 - INFO - Heart rate anomalies detected: 1
+2026-02-26 10:53:46,820 - INFO - High BP cases detected: 3
+2026-02-26 10:53:46,821 - ERROR - Gold layer failed: Invalid file path or buffer object type: <class 'int'>
+2026-02-26 10:53:46,821 - INFO - Gold Layer Completed
+2026-02-26 10:53:46,822 - INFO - Database updated successfully
+2026-02-26 10:53:46,822 - INFO - Starting Visualization Layer
+2026-02-26 10:53:47,204 - INFO - Visualizations created successfully
+2026-02-26 10:53:47,204 - INFO - Visualization Layer Completed
+2026-02-26 10:53:47,204 - INFO - Pipeline Execution Finished
+2026-02-26 10:57:12,432 - INFO - Logger initialized
+2026-02-26 10:57:12,433 - INFO - Pipeline Execution Started
+2026-02-26 10:57:12,438 - INFO - Bronze layer: Copied ehr.csv
+2026-02-26 10:57:12,438 - INFO - Bronze layer: Copied vitals.csv
+2026-02-26 10:57:12,439 - INFO - Bronze layer: Copied labs.csv
+2026-02-26 10:57:12,439 - INFO - Bronze layer completed
+2026-02-26 10:57:12,439 - INFO - Starting Silver Layer
+2026-02-26 10:57:12,440 - INFO - Cleaning dataframe started
+2026-02-26 10:57:12,443 - INFO - Removed 0 duplicate rows
+2026-02-26 10:57:12,443 - INFO - Cleaning dataframe completed
+2026-02-26 10:57:12,444 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-26 10:57:12,444 - INFO - Cleaning dataframe started
+2026-02-26 10:57:12,444 - INFO - Removed 0 duplicate rows
+2026-02-26 10:57:12,445 - INFO - Cleaning dataframe completed
+2026-02-26 10:57:12,445 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-26 10:57:12,445 - INFO - Cleaning dataframe started
+2026-02-26 10:57:12,446 - INFO - Removed 0 duplicate rows
+2026-02-26 10:57:12,449 - INFO - Converted timestamp column
+2026-02-26 10:57:12,449 - INFO - Cleaning dataframe completed
+2026-02-26 10:57:12,450 - INFO - labs.csv processed and saved to Silver layer
+2026-02-26 10:57:12,450 - INFO - Silver Layer Completed
+2026-02-26 10:57:12,450 - INFO - Initializing database
+2026-02-26 10:57:12,451 - INFO - Database initialized successfully
+2026-02-26 10:57:12,451 - INFO - Starting Gold Layer
+2026-02-26 10:57:12,452 - INFO - Total unique patients: 10
+2026-02-26 10:57:12,452 - INFO - Average Heart Rate: 91.1
+2026-02-26 10:57:12,454 - INFO - Heart rate anomalies detected: 1
+2026-02-26 10:57:12,455 - INFO - High BP cases detected: 3
+2026-02-26 10:57:12,457 - ERROR - Gold layer failed: Invalid file path or buffer object type: <class 'int'>
+2026-02-26 10:57:12,457 - INFO - Gold Layer Completed
+2026-02-26 10:57:12,457 - INFO - Database updated successfully
+2026-02-26 10:57:12,457 - INFO - Starting Visualization Layer
+2026-02-26 10:57:12,792 - INFO - Visualizations created successfully
+2026-02-26 10:57:12,792 - INFO - Visualization Layer Completed
+2026-02-26 10:57:12,792 - INFO - Pipeline Execution Finished
+2026-02-26 10:57:32,389 - INFO - Logger initialized
+2026-02-26 10:57:32,389 - INFO - Pipeline Execution Started
+2026-02-26 10:57:32,394 - INFO - Bronze layer: Copied ehr.csv
+2026-02-26 10:57:32,395 - INFO - Bronze layer: Copied vitals.csv
+2026-02-26 10:57:32,396 - INFO - Bronze layer: Copied labs.csv
+2026-02-26 10:57:32,396 - INFO - Bronze layer completed
+2026-02-26 10:57:32,396 - INFO - Starting Silver Layer
+2026-02-26 10:57:32,397 - INFO - Cleaning dataframe started
+2026-02-26 10:57:32,400 - INFO - Removed 0 duplicate rows
+2026-02-26 10:57:32,400 - INFO - Cleaning dataframe completed
+2026-02-26 10:57:32,400 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-26 10:57:32,401 - INFO - Cleaning dataframe started
+2026-02-26 10:57:32,401 - INFO - Removed 0 duplicate rows
+2026-02-26 10:57:32,401 - INFO - Cleaning dataframe completed
+2026-02-26 10:57:32,402 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-26 10:57:32,402 - INFO - Cleaning dataframe started
+2026-02-26 10:57:32,403 - INFO - Removed 0 duplicate rows
+2026-02-26 10:57:32,405 - INFO - Converted timestamp column
+2026-02-26 10:57:32,405 - INFO - Cleaning dataframe completed
+2026-02-26 10:57:32,406 - INFO - labs.csv processed and saved to Silver layer
+2026-02-26 10:57:32,406 - INFO - Silver Layer Completed
+2026-02-26 10:57:32,406 - INFO - Initializing database
+2026-02-26 10:57:32,409 - INFO - Database initialized successfully
+2026-02-26 10:57:32,409 - INFO - Starting Gold Layer
+2026-02-26 10:57:32,411 - INFO - Total unique patients: 10
+2026-02-26 10:57:32,411 - INFO - Average Heart Rate: 91.1
+2026-02-26 10:57:32,413 - INFO - Heart rate anomalies detected: 1
+2026-02-26 10:57:32,414 - INFO - High BP cases detected: 3
+2026-02-26 10:57:32,416 - ERROR - Gold layer failed: Invalid file path or buffer object type: <class 'int'>
+2026-02-26 10:57:32,416 - INFO - Gold Layer Completed
+2026-02-26 10:57:32,416 - INFO - Database updated successfully
+2026-02-26 10:57:32,416 - INFO - Starting Visualization Layer
+2026-02-26 10:57:32,717 - INFO - Visualizations created successfully
+2026-02-26 10:57:32,717 - INFO - Visualization Layer Completed
+2026-02-26 10:57:32,717 - INFO - Pipeline Execution Finished
+2026-02-26 11:06:37,605 - INFO - Logger initialized
+2026-02-26 11:06:37,605 - INFO - Pipeline Execution Started
+2026-02-26 11:06:37,612 - INFO - Bronze layer: Copied ehr.csv
+2026-02-26 11:06:37,613 - INFO - Bronze layer: Copied vitals.csv
+2026-02-26 11:06:37,615 - INFO - Bronze layer: Copied labs.csv
+2026-02-26 11:06:37,615 - INFO - Bronze layer completed
+2026-02-26 11:06:37,615 - INFO - Starting Silver Layer
+2026-02-26 11:06:37,615 - INFO - Cleaning dataframe started
+2026-02-26 11:06:37,619 - INFO - Removed 0 duplicate rows
+2026-02-26 11:06:37,619 - INFO - Cleaning dataframe completed
+2026-02-26 11:06:37,619 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-26 11:06:37,620 - INFO - Cleaning dataframe started
+2026-02-26 11:06:37,621 - INFO - Removed 0 duplicate rows
+2026-02-26 11:06:37,621 - INFO - Cleaning dataframe completed
+2026-02-26 11:06:37,621 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-26 11:06:37,621 - INFO - Cleaning dataframe started
+2026-02-26 11:06:37,622 - INFO - Removed 0 duplicate rows
+2026-02-26 11:06:37,626 - INFO - Converted timestamp column
+2026-02-26 11:06:37,626 - INFO - Cleaning dataframe completed
+2026-02-26 11:06:37,627 - INFO - labs.csv processed and saved to Silver layer
+2026-02-26 11:06:37,628 - INFO - Silver Layer Completed
+2026-02-26 11:06:37,628 - INFO - Initializing database
+2026-02-26 11:06:37,629 - INFO - Database initialized successfully
+2026-02-26 11:06:37,629 - INFO - Starting Gold Layer
+2026-02-26 11:06:37,631 - INFO - Total unique patients: 10
+2026-02-26 11:06:37,631 - INFO - Average Heart Rate: 91.1
+2026-02-26 11:06:37,633 - INFO - Heart rate anomalies detected: 1
+2026-02-26 11:06:37,634 - INFO - High BP cases detected: 3
+2026-02-26 11:06:37,637 - ERROR - Gold layer failed: Invalid file path or buffer object type: <class 'int'>
+2026-02-26 11:06:37,637 - INFO - Gold Layer Completed
+2026-02-26 11:06:37,637 - INFO - Database updated successfully
+2026-02-26 11:06:37,637 - INFO - Starting Visualization Layer
+2026-02-26 11:06:37,990 - INFO - Visualizations created successfully
+2026-02-26 11:06:37,990 - INFO - Visualization Layer Completed
+2026-02-26 11:06:37,990 - INFO - Pipeline Execution Finished
+2026-02-26 11:09:12,216 - INFO - Logger initialized
+2026-02-26 11:09:12,216 - INFO - Pipeline Execution Started
+2026-02-26 11:09:12,220 - INFO - Bronze layer: Copied ehr.csv
+2026-02-26 11:09:12,221 - INFO - Bronze layer: Copied vitals.csv
+2026-02-26 11:09:12,222 - INFO - Bronze layer: Copied labs.csv
+2026-02-26 11:09:12,222 - INFO - Bronze layer completed
+2026-02-26 11:09:12,222 - INFO - Starting Silver Layer
+2026-02-26 11:09:12,223 - INFO - Cleaning dataframe started
+2026-02-26 11:09:12,225 - INFO - Removed 0 duplicate rows
+2026-02-26 11:09:12,225 - INFO - Cleaning dataframe completed
+2026-02-26 11:09:12,226 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-26 11:09:12,226 - INFO - Cleaning dataframe started
+2026-02-26 11:09:12,226 - INFO - Removed 0 duplicate rows
+2026-02-26 11:09:12,227 - INFO - Cleaning dataframe completed
+2026-02-26 11:09:12,227 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-26 11:09:12,227 - INFO - Cleaning dataframe started
+2026-02-26 11:09:12,228 - INFO - Removed 0 duplicate rows
+2026-02-26 11:09:12,231 - INFO - Converted timestamp column
+2026-02-26 11:09:12,231 - INFO - Cleaning dataframe completed
+2026-02-26 11:09:12,232 - INFO - labs.csv processed and saved to Silver layer
+2026-02-26 11:09:12,232 - INFO - Silver Layer Completed
+2026-02-26 11:09:12,232 - INFO - Initializing database
+2026-02-26 11:09:12,233 - INFO - Database initialized successfully
+2026-02-26 11:09:12,233 - INFO - Starting Gold Layer
+2026-02-26 11:09:12,234 - INFO - Total unique patients: 10
+2026-02-26 11:09:12,235 - INFO - Average Heart Rate: 91.1
+2026-02-26 11:09:12,236 - INFO - Heart rate anomalies detected: 1
+2026-02-26 11:09:12,237 - INFO - High BP cases detected: 3
+2026-02-26 11:09:12,239 - ERROR - Gold layer failed: Invalid file path or buffer object type: <class 'int'>
+2026-02-26 11:09:12,239 - INFO - Gold Layer Completed
+2026-02-26 11:09:12,239 - INFO - Database updated successfully
+2026-02-26 11:10:02,973 - INFO - Logger initialized
+2026-02-26 11:10:02,973 - INFO - Pipeline Execution Started
+2026-02-26 11:10:02,978 - INFO - Bronze layer: Copied ehr.csv
+2026-02-26 11:10:02,979 - INFO - Bronze layer: Copied vitals.csv
+2026-02-26 11:10:02,980 - INFO - Bronze layer: Copied labs.csv
+2026-02-26 11:10:02,980 - INFO - Bronze layer completed
+2026-02-26 11:10:02,980 - INFO - Starting Silver Layer
+2026-02-26 11:10:02,980 - INFO - Cleaning dataframe started
+2026-02-26 11:10:02,983 - INFO - Removed 0 duplicate rows
+2026-02-26 11:10:02,983 - INFO - Cleaning dataframe completed
+2026-02-26 11:10:02,983 - INFO - ehr.csv processed and saved to Silver layer
+2026-02-26 11:10:02,984 - INFO - Cleaning dataframe started
+2026-02-26 11:10:02,984 - INFO - Removed 0 duplicate rows
+2026-02-26 11:10:02,984 - INFO - Cleaning dataframe completed
+2026-02-26 11:10:02,984 - INFO - vitals.csv processed and saved to Silver layer
+2026-02-26 11:10:02,985 - INFO - Cleaning dataframe started
+2026-02-26 11:10:02,985 - INFO - Removed 0 duplicate rows
+2026-02-26 11:10:02,987 - INFO - Converted timestamp column
+2026-02-26 11:10:02,987 - INFO - Cleaning dataframe completed
+2026-02-26 11:10:02,988 - INFO - labs.csv processed and saved to Silver layer
+2026-02-26 11:10:02,988 - INFO - Silver Layer Completed
+2026-02-26 11:10:02,988 - INFO - Initializing database
+2026-02-26 11:10:02,989 - INFO - Database initialized successfully
+2026-02-26 11:10:02,990 - INFO - Starting Gold Layer
+2026-02-26 11:10:02,991 - INFO - Total unique patients: 10
+2026-02-26 11:10:02,991 - INFO - Average Heart Rate: 91.1
+2026-02-26 11:10:02,992 - INFO - Heart rate anomalies detected: 1
+2026-02-26 11:10:02,993 - INFO - High BP cases detected: 3
+2026-02-26 11:10:02,995 - ERROR - Gold layer failed: Invalid file path or buffer object type: <class 'int'>
+2026-02-26 11:10:02,995 - INFO - Gold Layer Completed
+2026-02-26 11:10:02,995 - INFO - Database updated successfully

@@ -1,0 +1,11 @@
+patient_id,name,age,gender,admission_date,diagnosis
+1,Arjun Rao,45,Male,2026-02-01,Diabetes
+2,Meera Singh,30,Female,2026-02-02,Hypertension
+3,Rahul Verma,60,Male,2026-02-03,Cardiac Arrest
+4,Anita Sharma,25,Female,2026-02-04,Asthma
+5,Vikram Patel,50,Male,2026-02-05,Diabetes
+6,Priya Nair,35,Female,2026-02-06,Thyroid
+7,Rohan Das,40,Male,2026-02-07,Hypertension
+8,Sneha Iyer,29,Female,2026-02-08,Asthma
+9,Karan Malhotra,55,Male,2026-02-09,Cardiac Arrest
+10,Divya Kulkarni,33,Female,2026-02-10,Diabetes

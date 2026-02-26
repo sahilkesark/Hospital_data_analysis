@@ -1,0 +1,11 @@
+patient_id,lab_test,lab_result,test_date
+1,Blood Sugar,normal,2026-02-01
+2,Blood Sugar,abnormal,2026-02-02
+3,Cholesterol,abnormal,2026-02-03
+4,Oxygen Level,normal,2026-02-04
+5,Blood Sugar,abnormal,2026-02-05
+6,Thyroid,normal,2026-02-06
+7,Cholesterol,abnormal,2026-02-07
+8,Oxygen Level,normal,2026-02-08
+9,Cholesterol,abnormal,2026-02-09
+10,Blood Sugar,normal,2026-02-10
